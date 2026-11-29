@@ -59,4 +59,4 @@ Building finance-focused analytics in SQL, Power BI, R, Microsoft Fabric, Altery
 
 **Honeywell Aerospace** — Engineer Program Management Intern (Jun–Sep 2025)
 
-**Leslie's Pools** — Retail Operations Intern (Summer 2024): built Power BI reporting for 950+ stores and automated district manager survey data into Snowflake with SQL
+**Leslie's Pools** — Retail Operations Intern (Summer 2024)
