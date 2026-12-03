@@ -119,7 +119,8 @@
   @media (max-width: 900px) {
     nav { padding: 16px 24px; } .nav-links { display: none; }
     section { padding: 60px 24px; } .hero { padding: 100px 24px 60px; }
-    .projects-grid, .courses-grid, .certs-grid { grid-template-columns: 1fr; }
+    .projects-grid, .courses-grid, .certs-grid, .tg-top { grid-template-columns: 1fr !important; }
+    .tg-grid { grid-template-columns: 1fr 1fr !important; }
     .about-grid, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
     .hero-number { display: none; } .skills-bar { padding: 16px 24px; }
     footer { padding: 20px 24px; flex-direction: column; gap: 12px; text-align: center; }
@@ -170,6 +171,7 @@
     <div class="skill-pill"><span class="dot"></span>R / ggplot2</div>
     <div class="skill-pill"><span class="dot"></span>Investment Risk Analysis</div>
     <div class="skill-pill"><span class="dot"></span>Monte Carlo Simulation</div>
+    <div class="skill-pill"><span class="dot"></span>AI Agents (Claude API)</div>
     <div class="skill-pill"><span class="dot"></span>SQL</div>
     <div class="skill-pill"><span class="dot"></span>Power BI</div>
     <div class="skill-pill"><span class="dot"></span>DAX</div>
@@ -185,6 +187,7 @@
     <div class="skill-pill"><span class="dot"></span>R / ggplot2</div>
     <div class="skill-pill"><span class="dot"></span>Investment Risk Analysis</div>
     <div class="skill-pill"><span class="dot"></span>Monte Carlo Simulation</div>
+    <div class="skill-pill"><span class="dot"></span>AI Agents (Claude API)</div>
   </div>
 </div>
 
@@ -192,46 +195,118 @@
 <section id="projects">
   <div class="section-label">Work</div>
   <div class="section-title">FEATURED PROJECTS</div>
-  <p class="section-sub">Finance-focused projects on forecasting, budgeting, cost, risk, and financial controls: an end-to-end demand forecast and FP&amp;A project in Microsoft Fabric (in progress), Alteryx expense audit automation, Python investment risk modeling, and SQL Server earned value reporting.</p>
+  <p class="section-sub">Finance-focused projects on forecasting, budgeting, cost, risk, and financial controls: an end-to-end demand forecast, FP&amp;A and AI analytics agent project in Microsoft Fabric, Power BI and R, Alteryx expense audit automation, Python investment risk modeling, and SQL Server earned value reporting.</p>
   <div class="projects-grid">
 
-    <!-- PROJECT 1 — Thorne Golf (In Progress, Featured) -->
-    <div class="project-card reveal" style="padding:32px; grid-column: 1 / -1;">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+    <!-- PROJECT 1 — Thorne Golf (Featured, Complete) -->
+    <div class="project-card reveal" style="padding:40px; grid-column: 1 / -1;">
+      <div style="display:grid;grid-template-columns:1.1fr 0.9fr;gap:48px;align-items:start;" class="tg-top">
         <div>
-          <div style="display:inline-block;white-space:nowrap;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;padding:4px 10px;border:1px solid #F5C542;color:#F5C542;margin-bottom:14px;">IN PROGRESS</div>
-          <div class="project-num">01 / FORECASTING · FP&amp;A · ANALYTICS ENGINEERING</div>
-          <div class="project-title" style="font-size:24px;">THORNE GOLF: DEMAND FORECAST, FP&amp;A &amp; ANALYTICS AGENT</div>
-          <p class="project-desc" style="font-size:13px;margin-bottom:16px;">End-to-end analytics for <strong>Thorne Golf Co.</strong>, a simulated golf equipment maker selling 24 products through pro shops, off-course retailers and online. Three years of weekly sales (90,000+ rows) are cleaned in a <strong>Microsoft Fabric</strong> Lakehouse with Dataflow Gen2, modeled as a star schema in <strong>Power BI</strong> with DAX, and forecast 12 months ahead by category in <strong>R</strong>. The project adds SQL data quality rules, statistical tests of what drives sales, a <strong>budget vs. actual</strong> variance analysis, and an <strong>AI analytics agent</strong> scored against an answer key I built.</p>
-          <div class="tags" style="margin-bottom:16px;">
-            <span class="tag highlight">Microsoft Fabric</span><span class="tag highlight">Power BI / DAX</span><span class="tag highlight">SQL</span><span class="tag highlight">R</span>
-            <span class="tag">Demand Forecasting</span><span class="tag">Budget vs. Actual</span><span class="tag">Data Quality</span><span class="tag">AI Agent Evaluation</span>
+          <div style="display:inline-block;white-space:nowrap;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;padding:4px 10px;border:1px solid #2E9E4F;color:#2E9E4F;margin-bottom:14px;">FEATURED · COMPLETE</div>
+          <div class="project-num">01 / FORECASTING · FP&amp;A · ANALYTICS ENGINEERING · AI</div>
+          <div class="project-title" style="font-size:34px;">THORNE GOLF: DEMAND FORECAST, FP&amp;A &amp; ANALYTICS AGENT</div>
+          <p class="project-desc" style="font-size:14px;margin-bottom:16px;">End-to-end analytics for <strong>Thorne Golf Co.</strong>, a simulated golf equipment maker selling 24 products through pro shops, off-course retailers and online. I cleaned almost four years of weekly sales (<strong>90,000+ rows</strong>) in a <strong>Microsoft Fabric</strong> Lakehouse, modeled them as a star schema in <strong>Power BI</strong>, forecast 12 months ahead by category in <strong>R</strong>, and built a six-page dashboard that answers one question: <strong>where are we against the 2026 plan, and why?</strong></p>
+          <p class="project-desc" style="font-size:14px;margin-bottom:20px;">Revenue is <strong>$1.9M (6.7%) behind plan</strong> through October. The cause wasn't weak sales: the plan was built from 2025 sales without adjusting for product launch cycles, so categories that launched in 2025 were measured against their own launch spikes. My recommendation is to build the 2027 plan from the <strong>launch calendar</strong>, not prior-year sales.</p>
+          <div class="tags" style="margin-bottom:20px;">
+            <span class="tag highlight">Microsoft Fabric</span><span class="tag highlight">Power BI / DAX</span><span class="tag highlight">SQL</span><span class="tag highlight">R</span><span class="tag highlight">Claude API</span>
+            <span class="tag">Demand Forecasting</span><span class="tag">Budget vs. Actual</span><span class="tag">P&amp;L / Opex</span><span class="tag">Regression</span><span class="tag">Data Quality</span><span class="tag">AI Agent Evaluation</span>
           </div>
-          <span class="gh" style="opacity:0.6;cursor:default;">→ GITHUB REPO COMING SOON</span>
+          <a href="https://github.com/NikolasZeiner/Thorne-Golf-Demand-Forecast-FP-A-Analytics-Agent" target="_blank" class="gh">→ VIEW ON GITHUB</a>
         </div>
         <div>
-          <div class="viz-mockup" style="min-height:220px;">
-            <div class="viz-title">Build Progress</div>
-            <div style="margin-top:20px;display:flex;flex-direction:column;gap:12px;">
-              <div style="display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
-                <span style="min-width:62px;padding:3px 0;text-align:center;border:1px solid #2E9E4F;color:#2E9E4F;">DONE</span><span>Fabric Lakehouse and Dataflow Gen2 cleanup: duplicates, SKU fixes, blank regions</span>
+          <div class="viz-mockup" style="min-height:300px;">
+            <div class="viz-title">2026 Revenue vs. Plan by Category (Jan–Oct)</div>
+            <div style="margin-top:14px;display:flex;flex-direction:column;gap:9px;">
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Fairway Woods</span><span>+63.1% · +$650K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;left:50%;width:50.0%;background:#00C853;"></div></div>
               </div>
-              <div style="display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
-                <span style="min-width:62px;padding:3px 0;text-align:center;border:1px solid #2E9E4F;color:#2E9E4F;">DONE</span><span>Star-schema semantic model and core DAX measures, checked against SQL totals</span>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Bags</span><span>+1.5% · +$20K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;left:50%;width:1.2%;background:#00C853;"></div></div>
               </div>
-              <div style="display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
-                <span style="min-width:62px;padding:3px 0;text-align:center;border:1px solid #F5C542;color:#F5C542;">NEXT</span><span>Time-intelligence DAX, 12-month R forecast by category, first dashboard pages</span>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Accessories</span><span>+0.7% · +$5K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;left:50%;width:0.6%;background:#00C853;"></div></div>
               </div>
-              <div style="display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
-                <span style="min-width:62px;padding:3px 0;text-align:center;border:1px solid var(--border);color:var(--muted);">PLANNED</span><span>SQL views, data quality rules and statistical deep dives</span>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Golf Balls</span><span>−1.5% · −$87K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;right:50%;width:1.2%;background:#F5C542;"></div></div>
               </div>
-              <div style="display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
-                <span style="min-width:62px;padding:3px 0;text-align:center;border:1px solid var(--border);color:var(--muted);">PLANNED</span><span>FP&amp;A layer: P&amp;L, opex vs. budget, variance commentary</span>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Irons</span><span>−4.4% · −$216K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;right:50%;width:3.5%;background:#F5C542;"></div></div>
               </div>
-              <div style="display:flex;align-items:center;gap:12px;font-family:'DM Mono',monospace;font-size:10px;color:var(--muted);">
-                <span style="min-width:62px;padding:3px 0;text-align:center;border:1px solid var(--border);color:var(--muted);">PLANNED</span><span>AI analytics agent with read-only SQL, scored on a 20-question answer key</span>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Drivers</span><span>−5.8% · −$379K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;right:50%;width:4.6%;background:#F5C542;"></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Putters</span><span>−8.2% · −$273K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;right:50%;width:6.5%;background:#F5C542;"></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Wedges</span><span>−33.8% · −$1.0M</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;right:50%;width:26.8%;background:#FF3B30;"></div></div>
+              </div>
+              <div>
+                <div style="display:flex;justify-content:space-between;font-family:'DM Mono',monospace;font-size:9px;color:var(--muted);margin-bottom:3px;"><span>Hybrids</span><span>−36.5% · −$621K</span></div>
+                <div style="background:var(--border);height:8px;border-radius:2px;position:relative;overflow:hidden;"><div style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:rgba(255,255,255,0.25);"></div><div style="position:absolute;top:0;bottom:0;right:50%;width:28.9%;background:#FF3B30;"></div></div>
               </div>
             </div>
+          </div>
+          <div class="project-metrics" style="margin-top:2px;">
+            <div class="metric"><div class="metric-val">$32.9M</div><div class="metric-label">12-Mo Forecast</div></div>
+            <div class="metric"><div class="metric-val">−6.7%</div><div class="metric-label">Vs. 2026 Plan</div></div>
+            <div class="metric"><div class="metric-val">20/20</div><div class="metric-label">Agent Score</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-label" style="margin-top:44px;">Key Findings</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2px;" class="tg-grid">
+        <div style="background:var(--pitch);border:1px solid var(--border);padding:22px;">
+          <div class="metric-val" style="text-align:left;font-size:30px;">+31%</div>
+          <div class="metric-label" style="margin-bottom:10px;">Promo lift, not 69%</div>
+          <p style="font-size:12px;line-height:1.6;color:var(--muted);">Promo weeks look 69% bigger, but they fall in peak season. Controlling for week of year and year, the real lift is 30.8%.</p>
+        </div>
+        <div style="background:var(--pitch);border:1px solid var(--border);padding:22px;">
+          <div class="metric-val" style="text-align:left;font-size:30px;">+9%</div>
+          <div class="metric-label" style="margin-bottom:10px;">Units per 10% off</div>
+          <p style="font-size:12px;line-height:1.6;color:var(--muted);">A first model said discounts cut sales 52%: closeout markdowns hit models already in decline. Excluding closeouts, 10% off lifts units 9.3%.</p>
+        </div>
+        <div style="background:var(--pitch);border:1px solid var(--border);padding:22px;">
+          <div class="metric-val" style="text-align:left;font-size:30px;">+15%</div>
+          <div class="metric-label" style="margin-bottom:10px;">Freight over budget</div>
+          <p style="font-size:12px;line-height:1.6;color:var(--muted);">Opex is on budget overall (+0.7%), but Fulfillment &amp; Freight runs 15.4% over, offset by R&amp;D 12.2% under from open roles.</p>
+        </div>
+        <div style="background:var(--pitch);border:1px solid var(--border);padding:22px;">
+          <div class="metric-val" style="text-align:left;font-size:30px;">40%</div>
+          <div class="metric-label" style="margin-bottom:10px;">Pro shop custom-fit rate</div>
+          <p style="font-size:12px;line-height:1.6;color:var(--muted);">Green grass accounts custom-fit about 40% of clubs vs. about 25% at retail and online, so fitting days belong in pro shops.</p>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:44px;align-items:start;" class="tg-top">
+        <div>
+          <div class="section-label">How I Built It</div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-family:'Bebas Neue',sans-serif;font-size:18px;color:#5BC8F5;min-width:22px;line-height:1.2;">1</span><div style="font-size:12px;line-height:1.6;color:var(--muted);"><strong style="color:var(--white);font-weight:500;">Cleanup in Fabric.</strong> Dataflow Gen2 removed 46 duplicate rows, fixed 25 SKU codes and labeled 2 blank regions, while keeping 40 legitimate returns.</div></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-family:'Bebas Neue',sans-serif;font-size:18px;color:#5BC8F5;min-width:22px;line-height:1.2;">2</span><div style="font-size:12px;line-height:1.6;color:var(--muted);"><strong style="color:var(--white);font-weight:500;">Reconciled to the cent.</strong> Traced a 0.01-point KPI gap to the duplicate load and an import step dropping cents; every KPI now ties to SQL control totals.</div></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-family:'Bebas Neue',sans-serif;font-size:18px;color:#5BC8F5;min-width:22px;line-height:1.2;">3</span><div style="font-size:12px;line-height:1.6;color:var(--muted);"><strong style="color:var(--white);font-weight:500;">SQL views &amp; data quality.</strong> Budget vs. actual and monthly P&amp;L views, plus 6 automated DQ rules: 73 issues in raw data, 0 after cleanup.</div></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-family:'Bebas Neue',sans-serif;font-size:18px;color:#5BC8F5;min-width:22px;line-height:1.2;">4</span><div style="font-size:12px;line-height:1.6;color:var(--muted);"><strong style="color:var(--white);font-weight:500;">Forecasting in R.</strong> Compared ETS, ARIMA and regression with a launch indicator on a 6-month holdout; 6 of 9 categories forecast within 13% error.</div></div>
+          <div style="display:flex;gap:12px;align-items:flex-start;"><span style="font-family:'Bebas Neue',sans-serif;font-size:18px;color:#5BC8F5;min-width:22px;line-height:1.2;">5</span><div style="font-size:12px;line-height:1.6;color:var(--muted);"><strong style="color:var(--white);font-weight:500;">AI analytics agent.</strong> Claude writes read-only SQL to answer questions. Scored 18/20 on my answer key, then 20/20 after I wrote 3 business rules.</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="viz-mockup" style="padding:12px;padding-top:40px;min-height:0;">
+            <div class="viz-title">Power BI · Budget vs. Actual Page</div>
+            <a href="https://github.com/NikolasZeiner/Thorne-Golf-Demand-Forecast-FP-A-Analytics-Agent" target="_blank" style="pointer-events:all;display:block;"><img src="https://raw.githubusercontent.com/NikolasZeiner/Thorne-Golf-Demand-Forecast-FP-A-Analytics-Agent/main/images/BudgetVActual.png" alt="Thorne Golf Power BI budget vs. actual dashboard page" style="width:100%;display:block;border:1px solid var(--border);" loading="lazy"></a>
+          </div>
+          <div class="project-metrics" style="margin-top:2px;">
+            <div class="metric"><div class="metric-val">90K+</div><div class="metric-label">Rows Cleaned</div></div>
+            <div class="metric"><div class="metric-val">6</div><div class="metric-label">Dashboard Pages</div></div>
+            <div class="metric"><div class="metric-val">6.3%</div><div class="metric-label">Best Holdout MAPE</div></div>
           </div>
         </div>
       </div>
@@ -444,7 +519,7 @@
       <p>I'm <strong>Nikolas J. Zeiner</strong>, a Business Analytics graduate based in <strong>Chandler, AZ</strong> with a Master of Science in Business Analytics (GPA 3.27) and a BS in Business Analytics with a Minor in Accounting — both from <strong>Grand Canyon University, Colangelo College of Business</strong>.</p>
       <p>At <strong>Honeywell Aerospace</strong>, I built Tableau dashboards and automated reports that enhanced decision-making for engineering operations, and partnered with the EDM Automation team to standardize dashboards organization-wide. At <strong>Leslie's Pools</strong>, I designed a Power BI scorecard dashboard used across 950+ store locations, built SQL pipelines for operational data, and created Excel dashboards with advanced functions including VLOOKUP, XLOOKUP, and PivotTables.</p>
       <p>My capstone project applied <strong>Logistic Regression, Random Forest, and Gradient Boosting in R</strong> alongside Monte Carlo simulations in Power BI to forecast SLA breaches and inventory risk — the kind of end-to-end thinking I bring to every dataset.</p>
-      <p>I'm currently pursuing the <strong>AWS Certified Cloud Practitioner</strong> and <strong>PCAP Python</strong> certifications as I build toward cloud and data engineering. My recent independent work — an end-to-end demand forecast and FP&amp;A project in Microsoft Fabric I'm building now, an Alteryx expense audit automation, investment risk modeling, and construction project cost controls — is focused on finance: forecasting, tracking cost, measuring risk, and catching problems before they hit the budget.</p>
+      <p>I'm currently pursuing the <strong>AWS Certified Cloud Practitioner</strong> and <strong>PCAP Python</strong> certifications as I build toward cloud and data engineering. My recent independent work — an end-to-end demand forecast, FP&amp;A and AI analytics agent project in Microsoft Fabric, an Alteryx expense audit automation, investment risk modeling, and construction project cost controls — is focused on finance: forecasting, tracking cost, measuring risk, and catching problems before they hit the budget.</p>
       <p style="font-size:14px;">I've also completed self-directed coursework in Snowflake and dbt, data warehousing, BigQuery and MySQL, building toward data engineering work.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:32px;">
@@ -478,7 +553,7 @@
       </div>
       <div>
         <div class="skill-group-label">Technical Skills</div>
-        <div class="tags" style="margin-bottom:0;"><span class="tag">SQL Server</span><span class="tag">Power BI / DAX</span><span class="tag">Microsoft Fabric</span><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">Tableau</span><span class="tag">R</span><span class="tag">Alteryx</span><span class="tag">Snowflake</span></div>
+        <div class="tags" style="margin-bottom:0;"><span class="tag">SQL Server</span><span class="tag">Power BI / DAX</span><span class="tag">Microsoft Fabric</span><span class="tag">Python</span><span class="tag">Excel</span><span class="tag">Tableau</span><span class="tag">R</span><span class="tag">Alteryx</span><span class="tag">Snowflake</span><span class="tag">Claude API</span></div>
       </div>
     </div>
   </div>
